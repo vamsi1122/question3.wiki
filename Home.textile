@@ -1,0 +1,56 @@
+**# Question-2**
+autodata has four files including one in the sub-directory.
+
+autodata/
+├── empdirec
+│   └── testfile.txt
+├── index.sh
+├── input.txt
+└── our_program.py
+
+***
+[root@ip-172-31-58-210 questhree]# cat automation.sh 
+#!/bin/bash
+echo 
+echo Executing python program to list directories, sub-directories, files /root/autodata 
+python /root/questhree/third.py
+sleep 3s
+echo
+echo Executing python script to transform data from '**********' to '('***')' ***-****
+. /root/questhree/autodata/index.sh
+
+***
+
+***
+Automation.sh 
+* Executes third.py file which would result as below 
+
+Executing python program to list directories, sub-directories, files /root/autodata
+Directory: /root/questhree/autodata/
+Subdirectory: empdirec
+File: input.txt
+File: our_program.py
+File: index.sh
+----------------------------
+Directory: /root/questhree/autodata/empdirec
+File: testfile.txt
+----------------------------
+
+* Executing index.sh will transform data using our_program.py taking input.txt as input
+Executing python script to transform data from ********** to (***) ***-****
+
+Before transformation
+2343432543
+7655674567
+9878898789
+5476568478
+
+After transformation
+
+(234) 343-2543
+(765) 567-4567
+(987) 889-8789
+(547) 656-8478
+
+***
+
